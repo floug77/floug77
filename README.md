@@ -27,7 +27,7 @@ I build desktop applications, tools and experiments with modern technologies.
 - 💻 Developer interested in desktop applications and software engineering.
 - 🎮 Building tools and applications for the Minecraft community.
 - 🦀 Exploring Rust and the Tauri ecosystem.
-- 🎨 Interested in modern UI/UX and Material Design 3 Expressive.
+- 🎨 Interested in modern UI/UX and Material Design 3.
 - 🔧 I enjoy experimenting with technologies and building things from scratch.
 
 ## ⭐ Featured Projects
@@ -41,14 +41,6 @@ A Minecraft: Java Edition launcher built with **Tauri, Rust and React**.
 - Modrinth and CurseForge integration
 - Microsoft and offline accounts
 - World backups and automatic updates
-
-### 🧩 fo-forum
-
-A web forum project with user accounts, profiles and a shared database.
-
-### 📱 AeroGram
-
-An experimental Telegram-based Android client with a customized interface.
 
 ---
 
