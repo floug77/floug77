@@ -30,9 +30,14 @@ I build desktop applications, tools and experiments with modern technologies.
 - 🎨 Interested in modern UI/UX and Material Design 3.
 - 🔧 I enjoy experimenting with technologies and building things from scratch.
 
-## ⭐ Featured Projects
-
-### 🌙 [Lunex Launcher](https://github.com/floug77/Lunex)
+<h3>
+  <img src="https://raw.githubusercontent.com/floug77/Lunex/main/src-tauri/icons/128x128@2x.png"
+       width="24"
+       height="24"
+       align="absmiddle"
+       alt="Lunex">&nbsp;
+  <a href="https://github.com/floug77/Lunex">Lunex Launcher</a>
+</h3>
 
 A Minecraft: Java Edition launcher built with **Tauri, Rust and React**.
 
