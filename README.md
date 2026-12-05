@@ -20,7 +20,11 @@ I build desktop applications, tools and experiments with modern technologies.
 
 <br><br>
 
-<img src="assets/alonso.gif" width="660" alt="Fernando Alonso — Renault F1">
+<img
+  src="assets/alonso.gif"
+  width="100%"
+  alt="Fernando Alonso — Renault F1"
+/>
 
 </div>
 
