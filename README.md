@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Floug 👋
+👋
 
 **Developer · Creator of Lunex · Open Source Enthusiast**
 
