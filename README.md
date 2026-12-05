@@ -1,6 +1,6 @@
 <div align="center">
 
-👋
+<hr>
 
 **Developer · Creator of Lunex · Open Source Enthusiast**
 
@@ -24,36 +24,39 @@ I build desktop applications, tools and experiments with modern technologies.
 
 </div>
 
+<br>
+
+<div align="center">
+
+  <img
+    src="https://raw.githubusercontent.com/floug77/Lunex/main/src-tauri/icons/128x128@2x.png"
+    width="112"
+    height="112"
+    alt="Lunex Launcher"
+  />
+
+  <h2>
+    <a href="https://github.com/floug77/Lunex">Lunex Launcher</a>
+  </h2>
+
+  <p>
+    A modern Minecraft: Java Edition launcher built with <b>Tauri, Rust and React</b>.
+  </p>
+
+</div>
+
 ---
-
-## 🚀 About Me
-
-- 💻 Developer interested in desktop applications and software engineering.
-- 🎮 Building tools and applications for the Minecraft community.
-- 🦀 Exploring Rust and the Tauri ecosystem.
-- 🎨 Interested in modern UI/UX and Material Design 3.
-- 🔧 I enjoy experimenting with technologies and building things from scratch.
-
-<h3>
-  <img src="https://raw.githubusercontent.com/floug77/Lunex/main/src-tauri/icons/128x128@2x.png"
-       width="24"
-       height="24"
-       align="absmiddle"
-       alt="Lunex">&nbsp;
-  <a href="https://github.com/floug77/Lunex">Lunex Launcher</a>
-</h3>
-
-A Minecraft: Java Edition launcher built with **Tauri, Rust and React**.
 
 - Material 3 Expressive interface
 - Fabric, Forge, Quilt and NeoForge support
 - Modrinth and CurseForge integration
 - Microsoft and offline accounts
 - World backups and automatic updates
-
 ---
 
-## 🛠️ Technologies & Tools
+<h3 align="center">🛠️ Technologies & Tools</h3>
+
+---
 
 <div align="center">
 
