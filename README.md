@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hey, I'm Floug 👋
 
@@ -17,6 +17,10 @@ I build desktop applications, tools and experiments with modern technologies.
 <a href="mailto:floug77@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
+
+<br><br>
+
+<img src="assets/alonso.gif" width="480" alt="Fernando Alonso — Renault F1">
 
 </div>
 
