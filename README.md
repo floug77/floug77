@@ -14,9 +14,6 @@ I build desktop applications, tools and experiments with modern technologies.
 <a href="https://t.me/flougdev">
   <img src="https://img.shields.io/badge/Telegram-Personal-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Personal Telegram">
 </a>
-<a href="mailto:floug77@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
 
 <br><br>
 
@@ -28,7 +25,7 @@ I build desktop applications, tools and experiments with modern technologies.
 
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
 
